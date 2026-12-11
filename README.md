@@ -132,3 +132,29 @@ Website https://richkeyrick.com | YouTube https://www.youtube.com/@richkeyrick |
 > Months of sleepless nights, December 2026, coffee gone cold, bills paid. One star makes it worth it. Follow RichKeyRick.
 
 Copyright T. Ricky Husny (RichKeyRick).
+
+## Detail: the four layers
+
+1. **Mata Dunia, G.O.D Eye.** Public signals: news, geopolitics, aviation, ships, satellites, earthquakes, markets, energy. Every signal carries source, timestamp, and independence group.
+2. **OSINT Terkurasi.** Curated tools and method, not a raw list. Username presence, official account verification, domain and public footprint checks, lawful use only.
+3. **Otak Agen, A.L.I.E.N Brain.** Memory that recalls prior briefs, compares today against yesterday, and updates confidence Bayesian style instead of forgetting.
+4. **Tim Agen, 23 roles.** CEO, analyst, verifier, skeptic, researcher, writer, designer, QA, security, release manager, and the rest. The skeptic attacks the brief before a human ever sees it.
+
+## Detail: evidence report anatomy
+
+Claim. Sources with dates. Independence check, copies do not count twice. Bayesian confidence with worked numbers. Risk if wrong. Next action with owner. That is the product: not noise, a decision.
+
+## Detail: who pays and why
+
+Creators need cited world briefs. Businesses need competitor and reputation verification. Institutions need lawful public intelligence with audit trails. The free teaser proves method. The full version sells depth, dashboard, brain, team, and reports.
+
+## Detail: comparison matrix
+
+| Capability | World Monitor | Gods Eye | awesome-osint | gbrain | gstack | A.L.I.E.N-G.O.D |
+|---|---|---|---|---|---|---|
+| Live world eye | yes | yes | no | no | no | yes |
+| Curated OSINT method | partial | partial | list | no | no | yes |
+| Agent memory | no | no | no | yes | partial | yes |
+| Agent team | no | no | no | no | yes | yes |
+| Beginner bilingual | no | no | no | no | no | yes |
+| Cited confidence | partial | partial | no | partial | no | yes |

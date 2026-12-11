@@ -19,7 +19,6 @@ Five viral patterns, rebuilt as one original RichKeyRick system: a world eye, cu
 <img src="https://img.shields.io/github/forks/richkeyricks/alien-god-richkeyrick?style=for-the-badge">
 </p>
 
-<p align="center"><a href="https://github.com/richkeyricks/alien-god-richkeyrick"><img src="assets/star-this-repo.jpg" width="72%"></a></p>
 
 > This research took a very long time: sleepless nights, coffee, electricity, internet, and comparing five world-class systems line by line so you do not have to. Please be generous: follow RichKeyRick and star this repo. One star keeps it alive.
 
@@ -94,8 +93,6 @@ Worked example: prior 0.30, likelihood ratio 4. Posterior odds = 0.30/0.70 * 4 =
 ## Gallery
 
 <p align="center"><img src="assets/alien-god-eye-dashboard.jpg" width="100%"></p>
-<p align="center"><img src="assets/alien-god-flow.jpg" width="100%"></p>
-<p align="center"><img src="assets/alien-god-earth-eye.jpg" width="100%"></p>
 
 ## Quick start, three steps that work
 
@@ -127,7 +124,6 @@ Original work by T. Ricky Husny (RichKeyRick). Reuse must keep attribution and l
 
 Website https://richkeyrick.com | YouTube https://www.youtube.com/@richkeyrick | WhatsApp Channel RichKeyRick, please follow.
 
-<p align="center"><a href="https://github.com/richkeyricks/alien-god-richkeyrick"><img src="assets/star-months-of-nights.jpg" width="72%"></a></p>
 
 > Months of sleepless nights, December 2026, coffee gone cold, bills paid. One star makes it worth it. Follow RichKeyRick.
 
